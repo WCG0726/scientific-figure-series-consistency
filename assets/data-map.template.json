@@ -1,0 +1,89 @@
+{
+  "schema_version": "scientific-figure-data-map/v1",
+  "case_id": "[CASE_ID]",
+  "source": {
+    "files": [
+      "[SOURCE_FILE_PATH]"
+    ],
+    "kind": "svg|raster|table",
+    "evidence": "dom|ocr|vision|table"
+  },
+  "canvas": {
+    "width_mm": 180,
+    "height_mm": 120,
+    "viewBox": "[VIEWBOX]"
+  },
+  "panels": [
+    {
+      "id": "a",
+      "source_ref": "[SOURCE_NODE_OR_REGION]",
+      "chart_type": "line|scatter|bar|heatmap|schematic",
+      "axes": {
+        "x": {
+          "label": "[X_AXIS_LABEL]",
+          "unit": "[UNIT]",
+          "scale": "linear|log",
+          "min": 0,
+          "max": 0,
+          "ticks": [
+            0,
+            1
+          ]
+        },
+        "y": {
+          "label": "[Y_AXIS_LABEL]",
+          "unit": "[UNIT]",
+          "scale": "linear|log",
+          "min": 0,
+          "max": 0,
+          "ticks": [
+            0,
+            1
+          ]
+        }
+      },
+      "series": [
+        {
+          "id": "[SERIES_ID]",
+          "label": "[SERIES_LABEL]",
+          "encoding": {
+            "color": "[#HEX]",
+            "marker": "[circle|square|triangle|none]",
+            "line": "[solid|dashed|dotted|none]"
+          },
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "x_text": "[AS_SHOWN]",
+              "y_text": "[AS_SHOWN]",
+              "error": "[NONE_OR_ERROR_VALUE]"
+            }
+          ],
+          "confidence": "exact|estimated|unresolved"
+        }
+      ],
+      "annotations": [
+        {
+          "type": "equation|r2|p_value|sample_size|significance",
+          "text": "[ANNOTATION_TEXT]",
+          "source_ref": "[REFERENCE]",
+          "confidence": "exact|estimated|unresolved"
+        }
+      ],
+      "counts": {
+        "panels": 1,
+        "series": 1,
+        "points": 0,
+        "bars": 0,
+        "error_bars": 0
+      }
+    }
+  ],
+  "preserve": [
+    "[MUST_KEEP_TEXT_OR_NODE]"
+  ],
+  "unresolved": [
+    "[AMBIGUITY_TO_RESOLVE]"
+  ]
+}

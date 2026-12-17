@@ -1,0 +1,162 @@
+{
+  "schema_version": "scientific-chart-style-profiles/v1",
+  "status": "derived-from-user-reference-images",
+  "reference_note": "Style patterns extracted from three user-supplied chart examples. Use as reusable chart conventions; case-provided style rules still have highest priority.",
+  "global_rules": {
+    "panel_label_case": "lower",
+    "panel_label_weight": 700,
+    "panel_label_position": "outside top-left",
+    "axis_label_weight": 700,
+    "tick_label_weight": 400,
+    "legend_order_must_match_series_order": true,
+    "same_variable_same_limits_and_ticks": true,
+    "repeat_axis_labels_on_each_panel": true,
+    "no_color_only_encoding": true,
+    "category_color_map_must_not_change_between_panels": true,
+    "style_tokens_survive_chart_type_changes": true
+  },
+  "profiles": {
+    "multipanel_line_3x3": {
+      "reference": "user reference image 1",
+      "layout": {
+        "rows": 3,
+        "cols": 3,
+        "panels_per_cell": 1,
+        "align_axes": true,
+        "panel_letter_sequence": "a-i"
+      },
+      "axes": {
+        "frame": "box",
+        "background": "#FFFFFF",
+        "x_range": "same across panels when the x variable is shared",
+        "y_range": "same within a row for comparable variables",
+        "tick_label_weight": 400
+      },
+      "grid": {
+        "x": false,
+        "y": true,
+        "line_style": "dashed",
+        "color": "#D8D8D8",
+        "width_pt": 0.6
+      },
+      "palette": {
+        "series": [
+          "#D62728",
+          "#1F77B4",
+          "#111111"
+        ],
+        "note": "Approximate red/blue/black high-contrast palette seen in the reference; preserve role order across panels."
+      },
+      "marks": {
+        "line_width_pt": 1.4,
+        "marker": "circle",
+        "marker_size_pt": 4.2,
+        "fitted_line_and_markers_use_same_color_per_series": true
+      },
+      "legend": {
+        "position": "inside-top",
+        "layout": "compact row-based key",
+        "sequence_per_series": [
+          "line sample",
+          "marker sample",
+          "label"
+        ],
+        "order_fixed_across_panels": true
+      },
+      "scientific_notation": {
+        "style": "coefficient × 10^n",
+        "exponent_consistent_across_panels": true
+      }
+    },
+    "paired_bar": {
+      "reference": "user reference image 2",
+      "layout": {
+        "panels": 2,
+        "side_by_side": true,
+        "shared_y_scale_when_comparable": true,
+        "bar_width_ratio": 0.65,
+        "category_order_fixed": true
+      },
+      "axes": {
+        "frame": "left-bottom-only",
+        "y_starts_at_zero": true,
+        "grid": false
+      },
+      "palette": {
+        "pastel_categories": [
+          "#F4A8A0",
+          "#F6DEA0",
+          "#A6D7E8",
+          "#8FD0C4",
+          "#9AD39A",
+          "#C4A4C8"
+        ],
+        "note": "Use one fixed category-to-color mapping across every panel in the series."
+      },
+      "error_bars": {
+        "color": "#1F1F1F",
+        "width_pt": 1,
+        "cap_size_pt": 3,
+        "same_on_every_bar": true
+      },
+      "annotations": {
+        "significance_letters": true,
+        "case": "lower",
+        "color": "#111111",
+        "position": "consistent offset above the error bar"
+      },
+      "consistency_check": "If two panels repeat the same categories, keep the same bar colors; do not switch to a new palette between panels."
+    },
+    "paired_scatter_marginal": {
+      "reference": "user reference image 3",
+      "layout": {
+        "panels": 2,
+        "main_plot": "scatter + regression",
+        "top_marginal": "density or histogram",
+        "right_marginal": "density or histogram",
+        "same_data_for_variants": true
+      },
+      "palette": {
+        "groups": {
+          "green": "#6CB85A",
+          "blue": "#2E9AD6"
+        }
+      },
+      "transparency": {
+        "points": 0.48,
+        "confidence_band": 0.16,
+        "marginal_fill": 0.28
+      },
+      "regression": {
+        "line_width_pt": 1.3,
+        "confidence_band": true
+      },
+      "annotation": {
+        "content": [
+          "group",
+          "R²",
+          "p value"
+        ],
+        "position": "inside top-left",
+        "style": "group-colored text when contrast is sufficient; otherwise dark ink plus a colored swatch"
+      },
+      "axes": {
+        "grid": false,
+        "marginal_ticks": false,
+        "main_axis_label_weight": 700
+      },
+      "variants": {
+        "left": "density marginals",
+        "right": "histogram marginals",
+        "invariants": [
+          "same scatter points",
+          "same regression lines and confidence bands",
+          "same group colors",
+          "same axis limits",
+          "same statistical annotations"
+        ]
+      }
+    }
+  },
+  "cross_chart_rule": "Chart type may change layout, axes and marks. Semantic color roles, label spellings and typography roles stay fixed across the series."
+}

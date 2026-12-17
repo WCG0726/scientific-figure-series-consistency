@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="180mm" viewBox="0 0 1800 1800" role="img" aria-labelledby="fig2-title fig2-desc" data-figure-id="figure_2" data-grid-rows="3" data-grid-cols="3">
+  <title id="fig2-title">3 x 3 object-condition series</title>
+  <desc id="fig2-desc">Synthetic 3 by 3 grid. Each row repeats one logical object with the same vector symbol and colour role.</desc>
+  <defs>
+  <style><![CDATA[.figure_title { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 44px; font-weight: 700; fill: #1B2430; text-anchor: start; }
+.subtitle { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 23px; font-weight: 400; fill: #5B6878; text-anchor: start; }
+.caption { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 25px; font-weight: 400; fill: #1B2430; text-anchor: start; }
+.panel_label { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 29px; font-weight: 700; fill: #1B2430; text-anchor: start; }
+.object_label { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 29px; font-weight: 700; fill: #1B2430; text-anchor: middle; }
+.condition { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 23px; font-weight: 400; fill: #1B2430; text-anchor: middle; }
+.small { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 21px; font-weight: 400; fill: #1B2430; text-anchor: start; }
+text { text-rendering: geometricPrecision; }
+path, line, rect, circle, ellipse, polyline, polygon { vector-effect: non-scaling-stroke; }
+shape-rendering: geometricPrecision;]]></style>
+  <symbol id="icon-sample-tube" viewBox="0 0 220 300">
+      <path d="M58 72 L58 205 C58 243 82 264 110 264 C138 264 162 243 162 205 L162 72 Z" fill="#E8F3FA"/>
+      <path d="M58 188 L58 205 C58 243 82 264 110 264 C138 264 162 243 162 205 L162 188 Z" fill="#C9E2F3"/>
+      <path d="M58 72 L58 205 C58 243 82 264 110 264 C138 264 162 243 162 205 L162 72 Z" fill="none" stroke="#0072B2" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="48" y="38" width="124" height="36" rx="10" fill="#0072B2" stroke="#005A8C" stroke-width="3.5"/>
+      <line x1="58" y1="92" x2="162" y2="92" stroke="#0072B2" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="132" y1="132" x2="150" y2="132" stroke="#0072B2" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="132" y1="156" x2="150" y2="156" stroke="#0072B2" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="132" y1="180" x2="150" y2="180" stroke="#0072B2" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="132" y1="204" x2="150" y2="204" stroke="#0072B2" stroke-width="3.5" stroke-linecap="round"/>
+    </symbol>
+  <symbol id="icon-incubator" viewBox="0 0 260 280">
+      <rect x="18" y="58" width="224" height="196" rx="18" fill="#FDF2D9" stroke="#E69F00" stroke-width="5"/>
+      <rect x="38" y="84" width="130" height="142" rx="10" fill="#FFFFFF" stroke="#E69F00" stroke-width="3.5"/>
+      <line x1="50" y1="120" x2="156" y2="120" stroke="#E69F00" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="50" y1="156" x2="156" y2="156" stroke="#E69F00" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="50" y1="192" x2="156" y2="192" stroke="#E69F00" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="154" y1="136" x2="154" y2="176" stroke="#E69F00" stroke-width="5" stroke-linecap="round"/>
+      <rect x="180" y="84" width="44" height="88" rx="10" fill="#FFFFFF" stroke="#E69F00" stroke-width="3.5"/>
+      <rect x="190" y="96" width="24" height="18" rx="4" fill="#F3D48A" stroke="#E69F00" stroke-width="3.5"/>
+      <circle cx="202" cy="130" r="5" fill="#E69F00"/>
+      <circle cx="202" cy="148" r="5" fill="#E69F00"/>
+      <rect x="194" y="160" width="16" height="4" rx="2" fill="#E69F00"/>
+      <rect x="48" y="254" width="26" height="16" rx="4" fill="#E69F00"/>
+      <rect x="186" y="254" width="26" height="16" rx="4" fill="#E69F00"/>
+    </symbol>
+  <symbol id="icon-plate-reader" viewBox="0 0 260 270">
+      <rect x="18" y="98" width="224" height="132" rx="18" fill="#E6F7F2" stroke="#009E73" stroke-width="5"/>
+      <rect x="30" y="34" width="168" height="78" rx="10" fill="#FFFFFF" stroke="#009E73" stroke-width="5"/>
+      <g>
+      <circle cx="42.0" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="54.5" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="67.0" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="79.5" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="92.0" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="104.5" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="117.0" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="129.5" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="142.0" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="154.5" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="167.0" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="179.5" cy="46.0" r="2.8" fill="#009E73"/>
+      <circle cx="42.0" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="54.5" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="67.0" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="79.5" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="92.0" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="104.5" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="117.0" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="129.5" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="142.0" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="154.5" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="167.0" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="179.5" cy="53.2" r="2.8" fill="#009E73"/>
+      <circle cx="42.0" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="54.5" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="67.0" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="79.5" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="92.0" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="104.5" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="117.0" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="129.5" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="142.0" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="154.5" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="167.0" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="179.5" cy="60.4" r="2.8" fill="#009E73"/>
+      <circle cx="42.0" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="54.5" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="67.0" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="79.5" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="92.0" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="104.5" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="117.0" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="129.5" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="142.0" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="154.5" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="167.0" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="179.5" cy="67.6" r="2.8" fill="#009E73"/>
+      <circle cx="42.0" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="54.5" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="67.0" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="79.5" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="92.0" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="104.5" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="117.0" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="129.5" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="142.0" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="154.5" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="167.0" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="179.5" cy="74.8" r="2.8" fill="#009E73"/>
+      <circle cx="42.0" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="54.5" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="67.0" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="79.5" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="92.0" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="104.5" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="117.0" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="129.5" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="142.0" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="154.5" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="167.0" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="179.5" cy="82.0" r="2.8" fill="#009E73"/>
+      <circle cx="42.0" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="54.5" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="67.0" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="79.5" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="92.0" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="104.5" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="117.0" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="129.5" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="142.0" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="154.5" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="167.0" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="179.5" cy="89.2" r="2.8" fill="#009E73"/>
+      <circle cx="42.0" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="54.5" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="67.0" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="79.5" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="92.0" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="104.5" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="117.0" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="129.5" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="142.0" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="154.5" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="167.0" cy="96.4" r="2.8" fill="#009E73"/>
+      <circle cx="179.5" cy="96.4" r="2.8" fill="#009E73"/>
+      </g>
+      <line x1="34" y1="127" x2="172" y2="127" stroke="#009E73" stroke-width="3.5" stroke-linecap="round"/>
+      <rect x="188" y="118" width="38" height="72" rx="8" fill="#FFFFFF" stroke="#009E73" stroke-width="3.5"/>
+      <rect x="196" y="130" width="22" height="16" rx="3" fill="#B9E6D8" stroke="#009E73" stroke-width="3.5"/>
+      <circle cx="207" cy="160" r="5" fill="#009E73"/>
+      <circle cx="207" cy="176" r="5" fill="#009E73"/>
+      <rect x="44" y="230" width="26" height="16" rx="4" fill="#009E73"/>
+      <rect x="190" y="230" width="26" height="16" rx="4" fill="#009E73"/>
+    </symbol>
+  <marker id="arrowhead" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="18" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M0 0 L20 10 L0 20 Z" fill="#334155"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="1800" height="1800" fill="#FFFFFF"/>
+  <g data-role="panel" data-panel="a" data-panel-index="1" data-asset-id="sample_tube">
+    <circle cx="326.67" cy="296.00" r="136" fill="#E8F3FA"/>
+    <text class="panel_label" x="90.00" y="114.00">a</text>
+    <use href="#icon-sample-tube" x="251.67" y="193.50" width="150" height="205" data-asset-id="sample_tube"/>
+    <text class="object_label" x="326.67" y="480.00">Sample tube</text>
+    <text class="condition" x="326.67" y="523.00">10 µL</text>
+  </g>
+  <g data-role="panel" data-panel="b" data-panel-index="2" data-asset-id="sample_tube">
+    <circle cx="900.00" cy="296.00" r="136" fill="#E8F3FA"/>
+    <text class="panel_label" x="663.33" y="114.00">b</text>
+    <use href="#icon-sample-tube" x="825.00" y="193.50" width="150" height="205" data-asset-id="sample_tube"/>
+    <text class="object_label" x="900.00" y="480.00">Sample tube</text>
+    <text class="condition" x="900.00" y="523.00">15 µL</text>
+  </g>
+  <g data-role="panel" data-panel="c" data-panel-index="3" data-asset-id="sample_tube">
+    <circle cx="1473.33" cy="296.00" r="136" fill="#E8F3FA"/>
+    <text class="panel_label" x="1236.67" y="114.00">c</text>
+    <use href="#icon-sample-tube" x="1398.33" y="193.50" width="150" height="205" data-asset-id="sample_tube"/>
+    <text class="object_label" x="1473.33" y="480.00">Sample tube</text>
+    <text class="condition" x="1473.33" y="523.00">20 µL</text>
+  </g>
+  <g data-role="panel" data-panel="d" data-panel-index="4" data-asset-id="incubator">
+    <circle cx="326.67" cy="869.33" r="136" fill="#FDF2D9"/>
+    <text class="panel_label" x="90.00" y="687.33">d</text>
+    <use href="#icon-incubator" x="224.67" y="759.33" width="204" height="220" data-asset-id="incubator"/>
+    <text class="object_label" x="326.67" y="1053.33">Incubator</text>
+    <text class="condition" x="326.67" y="1096.33">25 °C</text>
+  </g>
+  <g data-role="panel" data-panel="e" data-panel-index="5" data-asset-id="incubator">
+    <circle cx="900.00" cy="869.33" r="136" fill="#FDF2D9"/>
+    <text class="panel_label" x="663.33" y="687.33">e</text>
+    <use href="#icon-incubator" x="798.00" y="759.33" width="204" height="220" data-asset-id="incubator"/>
+    <text class="object_label" x="900.00" y="1053.33">Incubator</text>
+    <text class="condition" x="900.00" y="1096.33">37 °C</text>
+  </g>
+  <g data-role="panel" data-panel="f" data-panel-index="6" data-asset-id="incubator">
+    <circle cx="1473.33" cy="869.33" r="136" fill="#FDF2D9"/>
+    <text class="panel_label" x="1236.67" y="687.33">f</text>
+    <use href="#icon-incubator" x="1371.33" y="759.33" width="204" height="220" data-asset-id="incubator"/>
+    <text class="object_label" x="1473.33" y="1053.33">Incubator</text>
+    <text class="condition" x="1473.33" y="1096.33">42 °C</text>
+  </g>
+  <g data-role="panel" data-panel="g" data-panel-index="7" data-asset-id="plate_reader">
+    <circle cx="326.67" cy="1442.67" r="136" fill="#E6F7F2"/>
+    <text class="panel_label" x="90.00" y="1260.67">g</text>
+    <use href="#icon-plate-reader" x="221.67" y="1333.67" width="210" height="218" data-asset-id="plate_reader"/>
+    <text class="object_label" x="326.67" y="1626.67">Plate reader</text>
+    <text class="condition" x="326.67" y="1669.67">450 nm</text>
+  </g>
+  <g data-role="panel" data-panel="h" data-panel-index="8" data-asset-id="plate_reader">
+    <circle cx="900.00" cy="1442.67" r="136" fill="#E6F7F2"/>
+    <text class="panel_label" x="663.33" y="1260.67">h</text>
+    <use href="#icon-plate-reader" x="795.00" y="1333.67" width="210" height="218" data-asset-id="plate_reader"/>
+    <text class="object_label" x="900.00" y="1626.67">Plate reader</text>
+    <text class="condition" x="900.00" y="1669.67">520 nm</text>
+  </g>
+  <g data-role="panel" data-panel="i" data-panel-index="9" data-asset-id="plate_reader">
+    <circle cx="1473.33" cy="1442.67" r="136" fill="#E6F7F2"/>
+    <text class="panel_label" x="1236.67" y="1260.67">i</text>
+    <use href="#icon-plate-reader" x="1368.33" y="1333.67" width="210" height="218" data-asset-id="plate_reader"/>
+    <text class="object_label" x="1473.33" y="1626.67">Plate reader</text>
+    <text class="condition" x="1473.33" y="1669.67">600 nm</text>
+  </g>
+</svg>

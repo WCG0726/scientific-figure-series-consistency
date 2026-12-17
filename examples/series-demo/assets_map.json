@@ -1,0 +1,48 @@
+{
+  "schema_version": "scientific-figure-assets-map/v1",
+  "series_id": "series-demo-lab-workflow",
+  "note": "Logical IDs are stable across the series; the same logical ID must always resolve to the same symbol and colour role.",
+  "stages": [
+    {
+      "id": "sample_tube",
+      "label": "Sample tube",
+      "symbol": "icon-sample-tube",
+      "color_role": "objects.sample_tube",
+      "source": "original-vector"
+    },
+    {
+      "id": "incubator",
+      "label": "Incubator",
+      "symbol": "icon-incubator",
+      "color_role": "objects.incubator",
+      "source": "original-vector"
+    },
+    {
+      "id": "plate_reader",
+      "label": "Plate reader",
+      "symbol": "icon-plate-reader",
+      "color_role": "objects.plate_reader",
+      "source": "original-vector"
+    }
+  ],
+  "figure_usage": {
+    "figure_1": {
+      "stage_order": [
+        "sample_tube",
+        "incubator",
+        "plate_reader"
+      ],
+      "instances_per_stage": 1
+    },
+    "figure_2": {
+      "stage_order": [
+        "sample_tube",
+        "incubator",
+        "plate_reader"
+      ],
+      "instances_per_stage": 3,
+      "rows": 3,
+      "cols": 3
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "scientific-figure-typography/v1",
+  "status": "locked-baseline",
+  "policy": {
+    "explicit_case_style_wins": true,
+    "max_primary_families_per_series": 2,
+    "keep_text_editable_in_svg": true,
+    "avoid_unrequested_decorative_fonts": true,
+    "role_mapping_must_be_constant_within_a_series": true
+  },
+  "families": {
+    "serif": {
+      "primary": "Times New Roman",
+      "stack": "\"Times New Roman\", \"Liberation Serif\", \"Nimbus Roman\", \"Noto Serif CJK SC\", \"Source Han Serif SC\", serif",
+      "weights": {
+        "regular": 400,
+        "bold": 700
+      },
+      "use_for": [
+        "figure_title",
+        "caption",
+        "explanatory_note"
+      ]
+    },
+    "sans": {
+      "primary": "Arial",
+      "stack": "\"Arial\", \"Liberation Sans\", \"Nimbus Sans\", \"Noto Sans CJK SC\", \"Source Han Sans SC\", sans-serif",
+      "weights": {
+        "regular": 400,
+        "bold": 700
+      },
+      "use_for": [
+        "panel_label",
+        "axis_label",
+        "tick_label",
+        "legend",
+        "node_label",
+        "object_label",
+        "callout",
+        "unit",
+        "data_label",
+        "scale_bar_label"
+      ]
+    }
+  },
+  "default_roles": {
+    "figure_title": {
+      "family": "serif",
+      "weight": 700,
+      "font_style": "normal"
+    },
+    "caption": {
+      "family": "serif",
+      "weight": 400,
+      "font_style": "normal"
+    },
+    "explanatory_note": {
+      "family": "serif",
+      "weight": 400,
+      "font_style": "normal"
+    },
+    "panel_label": {
+      "family": "sans",
+      "weight": 700,
+      "font_style": "normal",
+      "text_case": "lower"
+    },
+    "axis_label": {
+      "family": "sans",
+      "weight": 700,
+      "font_style": "normal"
+    },
+    "tick_label": {
+      "family": "sans",
+      "weight": 400,
+      "font_style": "normal"
+    },
+    "legend": {
+      "family": "sans",
+      "weight": 400,
+      "font_style": "normal"
+    },
+    "node_label": {
+      "family": "sans",
+      "weight": 400,
+      "font_style": "normal"
+    },
+    "object_label": {
+      "family": "sans",
+      "weight": 400,
+      "font_style": "normal"
+    },
+    "callout": {
+      "family": "sans",
+      "weight": 400,
+      "font_style": "normal"
+    },
+    "unit": {
+      "family": "sans",
+      "weight": 400,
+      "font_style": "normal"
+    },
+    "data_label": {
+      "family": "sans",
+      "weight": 400,
+      "font_style": "normal"
+    },
+    "scale_bar_label": {
+      "family": "sans",
+      "weight": 400,
+      "font_style": "normal"
+    }
+  },
+  "precedence": [
+    "explicit font rule in the case input or style.json",
+    "dominant typography roles found in the supplied reference figures",
+    "this locked baseline"
+  ],
+  "guardrails": {
+    "single_family_if_case_specifies_one": true,
+    "no_more_than_two_primary_families": true,
+    "do_not_mix_families_inside_one_text_element": true,
+    "preserve_weights_across_series": true,
+    "no_non_uniform_text_scaling": true,
+    "no_unmarked_font_substitution": true,
+    "italic_only_when_case_or_discipline_requires_it": true
+  }
+}

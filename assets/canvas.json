@@ -1,0 +1,132 @@
+{
+  "schema_version": "scientific-figure-canvas/v2",
+  "status": "locked-baseline",
+  "default_preset": "double_column",
+  "grid_default_preset": "double_column_grid_3x3",
+  "preview_dpi": 300,
+  "line_art_dpi_if_requested": 600,
+  "presets": {
+    "single_column": {
+      "width_mm": 85,
+      "height_mm": 64,
+      "aspect_ratio": "4:3",
+      "width_px_300dpi": 1004,
+      "height_px_300dpi": 756
+    },
+    "one_and_half_column": {
+      "width_mm": 120,
+      "height_mm": 80,
+      "aspect_ratio": "3:2",
+      "width_px_300dpi": 1417,
+      "height_px_300dpi": 945
+    },
+    "double_column": {
+      "width_mm": 180,
+      "height_mm": 120,
+      "aspect_ratio": "3:2",
+      "width_px_300dpi": 2126,
+      "height_px_300dpi": 1417
+    },
+    "double_column_grid_3x3": {
+      "width_mm": 180,
+      "height_mm": 180,
+      "aspect_ratio": "1:1",
+      "rows": 3,
+      "cols": 3,
+      "panel_aspect_ratio": "1:1",
+      "safe_margin_mm": 6,
+      "gutter_mm": 4,
+      "label_band_mm": 0,
+      "cell_width_mm": 53.333,
+      "cell_height_mm": 53.333,
+      "width_px_300dpi": 2126,
+      "height_px_300dpi": 2126,
+      "svg_viewBox": "0 0 1800 1800",
+      "use_when": "3x3 grid of square panels with labels placed inside each panel"
+    },
+    "double_column_grid_3x3_labeled": {
+      "width_mm": 180,
+      "height_mm": 198,
+      "aspect_ratio": "10:11",
+      "rows": 3,
+      "cols": 3,
+      "panel_aspect_ratio": "1:1",
+      "safe_margin_mm": 6,
+      "gutter_mm": 4,
+      "label_band_mm": 6,
+      "cell_width_mm": 53.333,
+      "cell_height_mm": 53.333,
+      "width_px_300dpi": 2126,
+      "height_px_300dpi": 2339,
+      "svg_viewBox": "0 0 1800 1980",
+      "use_when": "3x3 grid of square panels with one 6 mm caption band below each panel"
+    }
+  },
+  "svg": {
+    "width": "180mm",
+    "height": "120mm",
+    "viewBox": "0 0 1800 1200",
+    "units_per_mm": 10
+  },
+  "grid_layout": {
+    "enabled": true,
+    "detect_before_choosing_canvas": true,
+    "default_margin_mm": 6,
+    "default_gutter_mm": 4,
+    "default_label_band_mm": 0,
+    "external_label_band_mm": 6,
+    "default_cell_aspect_ratio": "source",
+    "min_cell_width_mm": 30,
+    "max_canvas_height_mm": 240,
+    "formula": {
+      "cell_width_mm": "(width_mm - 2*margin_mm - (cols-1)*gutter_mm) / cols",
+      "cell_height_mm": "cell_width_mm / cell_aspect",
+      "height_mm": "2*margin_mm + rows*cell_height_mm + (rows-1)*gutter_mm + rows*label_band_mm + extra_height_mm"
+    },
+    "rules": [
+      "Detect rows and columns from the case specification or the visible master-figure grid before choosing a canvas.",
+      "Preserve every row, column and panel; do not merge, remove or reflow panels.",
+      "Keep one panel aspect ratio across a series; if source panels differ, align to the dominant aspect ratio without cropping scientific content.",
+      "For a 3x3 grid of square panels, default to 180x180 mm rather than forcing the 180x120 mm 3:2 canvas.",
+      "Reserve a label band below a panel only when labels sit outside the image area; keep the band height constant for every row."
+    ]
+  },
+  "journal_profiles": {
+    "nature": {
+      "single_column_mm": 89,
+      "one_and_half_column_mm": 120,
+      "double_column_mm": 183,
+      "max_height_mm": 170,
+      "font_pt_range": [5, 7]
+    },
+    "science": {
+      "widths_mm": [57, 121, 184],
+      "default_font_pt": 8,
+      "min_font_pt": 6,
+      "min_line_pt": 0.28
+    },
+    "cell_press": {
+      "single_column_mm": 85,
+      "double_column_mm": 174,
+      "font_pt_range": [6, 8],
+      "line_pt_range": [0.5, 1.5]
+    },
+    "note": "Reference values from official journal guidance. Case requirements and current journal instructions take precedence."
+  },
+  "precedence": [
+    "width, height, canvas, viewBox or aspect ratio explicitly specified by the case",
+    "native geometry and aspect ratio of the supplied master figures",
+    "this locked baseline"
+  ],
+  "guardrails": {
+    "same_canvas_family_across_series": true,
+    "preserve_layout_orientation": true,
+    "preserve_panel_grid_counts": true,
+    "preserve_panel_aspect_ratios": true,
+    "no_non_uniform_scaling": true,
+    "no_cropping_of_scientific_content": true,
+    "minimum_internal_safe_margin_mm": 6,
+    "svg_is_master_png_is_export": true,
+    "png_must_match_svg_aspect_ratio": true
+  }
+}

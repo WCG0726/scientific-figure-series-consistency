@@ -1,0 +1,113 @@
+{
+  "schema_version": "scientific-figure-series-style/v1",
+  "name": "series-demo-lab-workflow",
+  "status": "self-authored-demonstration",
+  "notes": "Original synthetic series for exercising style, asset and grid consistency. It is not an official test case and must yield to case-supplied style rules.",
+  "units_per_mm": 10,
+  "fonts": {
+    "serif": {
+      "family": "Times New Roman",
+      "stack": "\"Times New Roman\", \"Liberation Serif\", \"Nimbus Roman\", \"Noto Serif CJK SC\", serif"
+    },
+    "sans": {
+      "family": "Arial",
+      "stack": "\"Arial\", \"Liberation Sans\", \"Nimbus Sans\", \"Noto Sans CJK SC\", sans-serif"
+    }
+  },
+  "palette": {
+    "ink": "#1B2430",
+    "muted": "#5B6878",
+    "border": "#D7DEE8",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F7F9FC",
+    "connector": "#334155",
+    "objects": {
+      "sample_tube": {
+        "base": "#0072B2",
+        "dark": "#005A8C",
+        "tint": "#E8F3FA",
+        "tint2": "#C9E2F3"
+      },
+      "incubator": {
+        "base": "#E69F00",
+        "dark": "#8A5A00",
+        "tint": "#FDF2D9",
+        "tint2": "#F3D48A"
+      },
+      "plate_reader": {
+        "base": "#009E73",
+        "dark": "#006E50",
+        "tint": "#E6F7F2",
+        "tint2": "#B9E6D8"
+      }
+    }
+  },
+  "strokes_units": {
+    "object": 5,
+    "detail": 3.5,
+    "connector": 4,
+    "panel_border": 2.5,
+    "rule": 2
+  },
+  "radii_units": {
+    "card": 24,
+    "panel": 18,
+    "small": 10
+  },
+  "typography_units": {
+    "figure_title": {
+      "size": 44,
+      "weight": 700,
+      "family": "serif",
+      "anchor": "start"
+    },
+    "subtitle": {
+      "size": 23,
+      "weight": 400,
+      "family": "sans",
+      "anchor": "start"
+    },
+    "caption": {
+      "size": 25,
+      "weight": 400,
+      "family": "serif",
+      "anchor": "start"
+    },
+    "panel_label": {
+      "size": 29,
+      "weight": 700,
+      "family": "sans",
+      "anchor": "start"
+    },
+    "object_label": {
+      "size": 29,
+      "weight": 700,
+      "family": "sans",
+      "anchor": "middle"
+    },
+    "condition": {
+      "size": 23,
+      "weight": 400,
+      "family": "sans",
+      "anchor": "middle"
+    },
+    "small": {
+      "size": 21,
+      "weight": 400,
+      "family": "sans",
+      "anchor": "start"
+    }
+  },
+  "canvas": {
+    "figure_1": {
+      "width_mm": 180,
+      "height_mm": 120,
+      "viewBox": "0 0 1800 1200"
+    },
+    "figure_2": {
+      "width_mm": 180,
+      "height_mm": 180,
+      "viewBox": "0 0 1800 1800"
+    }
+  }
+}
