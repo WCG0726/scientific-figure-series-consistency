@@ -1,0 +1,215 @@
+{
+  "schema_version": "scientific-asset-source-catalog/v1",
+  "source_article": "https://zhuanlan.zhihu.com/p/677863535",
+  "source_title": "科研绘图王炸：11款矢量素材免费网站/软件合集！",
+  "note": "Selection guide learned from the article and related public sites. Availability, account requirements and licenses change; verify each source and each asset before use.",
+  "selection_order": [
+    "case-provided assets",
+    "self-authored vector icons and templates",
+    "open-license icon libraries with per-asset verification",
+    "domain-specific structure or pathway libraries",
+    "commercial or trial-based all-in-one tools only when their terms fit the case"
+  ],
+  "sources": [
+    {
+      "id": "bioicons",
+      "name": "Bioicons",
+      "url": "https://bioicons.com/",
+      "category": "icon library",
+      "formats": [
+        "SVG"
+      ],
+      "best_for": [
+        "cells",
+        "organs",
+        "labware",
+        "molecular and biological icons"
+      ],
+      "editing_notes": "Open SVG in a vector editor; ungroup, recolor and simplify while preserving the source file.",
+      "license_note": "Open-license collection, but verify the license attached to each icon.",
+      "account_required": false
+    },
+    {
+      "id": "scidraw",
+      "name": "SciDraw",
+      "url": "https://scidraw.io/",
+      "category": "icon library",
+      "formats": [
+        "SVG",
+        "PNG",
+        "JPEG"
+      ],
+      "best_for": [
+        "cells",
+        "model organisms",
+        "lab consumables",
+        "reusable scientific icons"
+      ],
+      "editing_notes": "Flat, limited-color icons; easy to recolor. Search SVG-only results and check for embedded raster elements.",
+      "license_note": "Per-asset CC-BY 4.0 or CC0 1.0 in the public API; record author, DOI and modifications.",
+      "account_required": false
+    },
+    {
+      "id": "phylopic",
+      "name": "PhyloPic",
+      "url": "https://www.phylopic.org/",
+      "category": "silhouette library",
+      "formats": [
+        "SVG",
+        "PNG"
+      ],
+      "best_for": [
+        "organism silhouettes",
+        "phylogenetic trees",
+        "comparative and evolutionary figures"
+      ],
+      "editing_notes": "Silhouettes are suitable for monochrome recolor and small-size reuse.",
+      "license_note": "Licenses vary by image; check the individual image page.",
+      "account_required": false
+    },
+    {
+      "id": "iconfinder",
+      "name": "Iconfinder",
+      "url": "https://www.iconfinder.com/",
+      "category": "general icon library",
+      "formats": [
+        "SVG",
+        "PNG",
+        "EPS"
+      ],
+      "best_for": [
+        "generic icons",
+        "UI-like symbols",
+        "supplementary 2D or 3D graphics"
+      ],
+      "editing_notes": "Filter for free and appropriately licensed items; unify colors and stroke widths after import.",
+      "license_note": "Mixed commercial and free licenses; verify the exact asset license.",
+      "account_required": false
+    },
+    {
+      "id": "iconfont",
+      "name": "Iconfont",
+      "url": "https://www.iconfont.cn/",
+      "category": "general icon library",
+      "formats": [
+        "SVG",
+        "PNG",
+        "EPS"
+      ],
+      "best_for": [
+        "simple minimal icons",
+        "supplementary diagram symbols"
+      ],
+      "editing_notes": "Simple shapes are easy to recolor in vector editors; check author and license information.",
+      "license_note": "Verify the license on each icon and the platform terms.",
+      "account_required": true
+    },
+    {
+      "id": "smart",
+      "name": "Servier SMART",
+      "url": "https://smart.servier.com/",
+      "category": "medical and biological illustration library",
+      "formats": [
+        "PNG",
+        "PPT"
+      ],
+      "best_for": [
+        "anatomy",
+        "cells",
+        "medical equipment",
+        "teaching and mechanism diagrams"
+      ],
+      "editing_notes": "PPT assets can be ungrouped and edited; copy into a vector editor when needed.",
+      "license_note": "Check the current SMART terms and attribution requirements before reuse.",
+      "account_required": false
+    },
+    {
+      "id": "swissbiopics",
+      "name": "SwissBioPics",
+      "url": "https://www.swissbiopics.org/",
+      "category": "subcellular structure library",
+      "formats": [
+        "SVG"
+      ],
+      "best_for": [
+        "detailed cell and organelle anatomy",
+        "subcellular mechanism panels"
+      ],
+      "editing_notes": "Detailed grayscale vector art can be split into organelles or sub-structures and reused as a component library.",
+      "license_note": "Verify the license and attribution requirements for each illustration.",
+      "account_required": false
+    },
+    {
+      "id": "scienceslides",
+      "name": "ScienceSlides / SilenceSlide",
+      "url": null,
+      "category": "pathway template library",
+      "formats": [
+        "PPT"
+      ],
+      "best_for": [
+        "signaling pathways",
+        "cell and tissue diagrams",
+        "biomedical templates"
+      ],
+      "editing_notes": "PPT components can be ungrouped, recolored and rearranged; preserve literature references when present.",
+      "license_note": "Obtain from an authorized source and verify the plugin and template terms.",
+      "account_required": false
+    },
+    {
+      "id": "pathway_builder",
+      "name": "Pathway Builder Tool 2.0",
+      "url": null,
+      "category": "pathway template library",
+      "formats": [
+        "native templates",
+        "exported image formats"
+      ],
+      "best_for": [
+        "molecular biology pathway diagrams",
+        "organelles",
+        "molecules",
+        "arrows"
+      ],
+      "editing_notes": "Use built-in templates and elements as starting blocks, then rebuild with the case style.",
+      "license_note": "Verify the software license and template reuse terms.",
+      "account_required": false
+    },
+    {
+      "id": "ibs20",
+      "name": "IBS 2.0",
+      "url": "https://ibs.renlab.org/#/home",
+      "category": "protein and nucleotide diagram tool",
+      "formats": [
+        "exported vector or image formats"
+      ],
+      "best_for": [
+        "protein domain diagrams",
+        "nucleotide sequence diagrams",
+        "functional-element schematics"
+      ],
+      "editing_notes": "Start from a template and use polygons, brackets, curves and polylines to represent functional elements.",
+      "license_note": "Check the current service and export terms.",
+      "account_required": false
+    },
+    {
+      "id": "biorender",
+      "name": "BioRender",
+      "url": "https://biorender.com/",
+      "category": "all-in-one icon and template platform",
+      "formats": [
+        "PNG",
+        "JPG",
+        "PDF"
+      ],
+      "best_for": [
+        "integrated mechanism templates",
+        "fast composition from curated icons",
+        "presentation and publication figures"
+      ],
+      "editing_notes": "Edit colors, sizes, labels and component positions; export at the resolution allowed by the current plan.",
+      "license_note": "Commercial platform with subscription or trial terms; verify publication and reuse rights.",
+      "account_required": true
+    }
+  ]
+}

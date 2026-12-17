@@ -68,6 +68,31 @@ description: Reuse supplied scientific illustration assets and keep a series vis
 5. **跨图表一致性**：图表类型可以改变坐标区和布局，但语义颜色、字体角色、标签拼写、图例顺序和科学内容保持不变；同一类别在不同面板中不换颜色。
 6. **字重层级**：坐标轴标题加粗，刻度标签常规；标题/图注和坐标轴标签保持一致层级，不随面板改变。
 
+### 材料结构图的补充规则
+
+材料图先读 `references/material-drawing.md` 和 `assets/material-patterns.json`。
+
+1. **先确定结构问题和表示模式**：球棍、空间填充、缩小球、晶胞、配位多面体、层状截面或顶视晶格；同一问题只选一种主表达。
+2. **颜色和图例绑定物种/位点**：同一元素或位点在整个系列中固定颜色；同一元素的不等价位点若用不同颜色，必须在图例中说明原因。
+3. **显式给出占位和数量**：如 A 顶点 8 × 1/8、B 体心 1、X 面心 6 × 1/2；公式、晶胞计数和配位数互相核对。
+4. **多视图保持一致**：晶胞、配位多面体、单胞计数或侧视/顶视图之间，物种颜色、命名和结构参数保持一致；标注透视、正交、侧视或顶视。
+5. **定量标注必须有来源**：晶格常数、键长、键角、配位数、堆垛顺序和缺陷浓度只写输入提供或可验证的值；没有来源时用占位符并注明示意。
+6. **区分模型类型**：明确标出精确结构、缩小球模型、局部放大或“schematic / not to scale”。
+7. **精确结构使用领域工具**：CIF/POSCAR、SMILES/RDKit 或等价结构数据；机制箭头只表达输入支持的结论。
+
+### 外部素材与授权
+
+外部素材只在案例允许且缺少合适图标时使用，案例提供的素材优先。详见 `references/asset-sourcing.md`。
+
+可选来源目录见 `assets/asset-source-catalog.json`：Bioicons、SciDraw、PhyloPic、SMART、Iconfinder、Iconfont 适合图标和剪影；SwissBioPics 适合细节较多的细胞/细胞器结构；ScienceSlides、Pathway Builder 适合通路模板；IBS2.0 适合蛋白/核酸结构域示意；BioRender 适合一体化模板。每个来源和每个素材的许可都需要单独核对。
+
+1. **先查元数据再下载**：用 `python scripts/search_scidraw.py --query ... --vector-only` 查询 SciDraw 等来源的作者、许可、DOI 和来源页。
+2. **逐项核对许可**：SciDraw 常见 CC-BY 4.0 与 CC0 1.0，但必须以单个图稿的 `license` 字段为准；CC-BY 必须保留作者、标题、来源、许可链接、DOI 和修改说明。
+3. **区分原始与派生**：保留原文件，派生文件单独保存并记录改色、缩放、viewBox 归一化和描边统一。
+4. **检查 SVG 质量**：优先纯矢量，检查是否含 `<image>` 或外链位图；必要时归一化 viewBox、class 和颜色，但不要删除版权元数据。
+5. **风格映射**：SciDraw 常见扁平、少量颜色、简洁剪影，适合小尺寸图标；复用时映射到系列颜色、线宽和圆角规则，不改变对象的科学形态。
+6. **写入来源记录**：在 `assets_map.json` 和 `assets/asset-provenance.template.json` 中登记逻辑 ID、作者、许可、DOI、来源、原始文件、派生文件、修改和使用位置。
+
 ### 样例的定位
 
 `examples/series-demo/` 是自建合成复现，不是官方测试案例。它演示：
@@ -77,6 +102,8 @@ description: Reuse supplied scientific illustration assets and keep a series vis
 - `style.json`、`assets_map.json`：可复用样式和资产映射；
 - `build_demo_series.py`：从同一份令牌生成两张 SVG；
 - `validate_demo.py`：程序化检查画布、面板数量、symbol 引用和字体角色。
+
+`examples/mechanism-demo/` 提供另一组自建机制图示例：层状材料、芳香环表面锚定、病毒进入、四阶段机理流程和钙钛矿多视图。每张图都带 `style.json` 和 `build_mechanisms.py`，用于演示材料结构的多视图、占位计数和机制流程。
 
 正式案例出现不同风格时，沿用这些方法，不照抄样例的调色板或排版；案例的字体、素材和版式规则优先。
 

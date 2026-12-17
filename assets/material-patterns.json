@@ -1,0 +1,107 @@
+{
+  "schema_version": "scientific-material-figure-patterns/v1",
+  "source_note": "General presentation conventions learned from MSE3D (https://mse3d.com/). No site assets, animations, code or copyrighted artwork are copied. Case inputs take precedence.",
+  "representation_modes": [
+    {
+      "id": "ball_and_stick",
+      "use_for": "bond connectivity and coordination geometry",
+      "required_labels": [
+        "species legend",
+        "bond meaning"
+      ]
+    },
+    {
+      "id": "space_filling",
+      "use_for": "atomic size, packing and interstices",
+      "required_labels": [
+        "species legend",
+        "scale convention"
+      ]
+    },
+    {
+      "id": "reduced_sphere",
+      "use_for": "clear interstitial visibility",
+      "required_labels": [
+        "reduced-sphere note"
+      ]
+    },
+    {
+      "id": "unit_cell",
+      "use_for": "translation symmetry and atoms per cell",
+      "required_labels": [
+        "cell boundary",
+        "site occupancy"
+      ]
+    },
+    {
+      "id": "coordination_polyhedron",
+      "use_for": "local coordination geometry",
+      "required_labels": [
+        "central atom",
+        "vertex species",
+        "coordination number"
+      ]
+    },
+    {
+      "id": "layered_stack",
+      "use_for": "layered materials and interfaces",
+      "required_labels": [
+        "layer identity",
+        "interlayer species",
+        "view direction"
+      ]
+    },
+    {
+      "id": "top_view_lattice",
+      "use_for": "surface lattice and adsorption sites",
+      "required_labels": [
+        "surface site legend"
+      ]
+    }
+  ],
+  "required_metadata": [
+    "view type (perspective, orthogonal, side, top)",
+    "species or site color legend",
+    "chemical formula or stoichiometry",
+    "atoms per cell or occupancy calculation when applicable",
+    "lattice parameter, bond length or angle only when sourced",
+    "model type and scale note (exact, reduced-sphere, schematic)",
+    "source reference or case-provided object identity"
+  ],
+  "template_sequences": {
+    "crystal_multiview": [
+      "unit cell",
+      "coordination polyhedron",
+      "site count"
+    ],
+    "layered_interface": [
+      "side view",
+      "top view",
+      "interlayer zoom"
+    ],
+    "structure_to_mechanism": [
+      "structure",
+      "local interaction",
+      "process",
+      "property or readout"
+    ]
+  },
+  "rules": [
+    "Use one fixed color and shape per species or site across the whole series.",
+    "Different colors for inequivalent sites of the same element must be explained in the legend.",
+    "Show site occupancy counts explicitly instead of only stating the formula.",
+    "Do not mix perspective and orthogonal views without labeling each.",
+    "Do not present a schematic or reduced-sphere model as a to-scale structure.",
+    "Use crystallographic directions and planes only when the notation is supplied or verified.",
+    "Keep structure facts separate from inferred mechanism arrows.",
+    "Prefer CIF/POSCAR or SMILES-based tools when exact geometry is required."
+  ],
+  "qa_checks": [
+    "species colors match the legend",
+    "unit-cell counts and chemical formula agree",
+    "coordination numbers and local geometry are consistent across views",
+    "labels do not overlap atoms, bonds, cell edges or other labels",
+    "view type and scale convention are stated",
+    "mechanism arrows remain within the evidence supplied by the case"
+  ]
+}

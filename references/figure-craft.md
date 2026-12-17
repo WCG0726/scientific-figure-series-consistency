@@ -104,3 +104,11 @@ SVG 作为主文件，PNG 由同一 SVG 渲染，避免另写一套绘图层造�
 ## 6. 数据图条件分支
 
 本题主线是机理图、实验示意图和对象素材的系列统一。只有案例中确实出现坐标轴、数据点、柱值、误差条或统计注释时，才在风格统一前建立数据图：识别面板、单位、尺度、系列、数值和统计注释，再生成 `data_map.json`。该流程见 `references/data-recognition.md`，结构模板见 `assets/data-map.template.json`，SVG 清单工具为 `scripts/svg_inventory.py`。
+
+## 7. 材料结构图补充
+
+材料结构图可参考 `references/material-drawing.md` 和 `assets/material-patterns.json`：用晶胞、配位多面体、单胞计数等多视图表达同一结构；固定物种/位点颜色；显式标注占位数、配位数和模型类型；区分精确结构与缩小球/示意模型。
+
+## 8. 外部素材与授权
+
+需要补充外部图标时，先读 `references/asset-sourcing.md` 和 `assets/asset-source-catalog.json`，用 `scripts/search_scidraw.py` 查询作者、许可、DOI 和来源；按 `assets/asset-provenance.template.json` 记录原始文件、派生文件和修改。Bioicons、SciDraw、PhyloPic、SMART 等适合图标，SwissBioPics 适合细结构，ScienceSlides/Pathway Builder 适合通路模板，IBS2.0 适合序列/结构域图，BioRender 适合一体化模板；每个来源和素材的许可单独核对。CC-BY 素材保留署名、许可链接和 DOI。

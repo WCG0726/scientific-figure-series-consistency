@@ -1,0 +1,28 @@
+{
+  "schema_version": "scientific-asset-provenance/v1",
+  "assets": [
+    {
+      "logical_id": "[LOGICAL_ID]",
+      "source": "case-provided|self-authored|SciDraw|other",
+      "title": "[TITLE]",
+      "author": "[AUTHOR]",
+      "year": "[YEAR]",
+      "license": "CC-BY-4.0|CC0-1.0|case-license",
+      "license_url": "[LICENSE_URL]",
+      "doi": "[DOI_OR_EMPTY]",
+      "source_url": "[SOURCE_PAGE_URL]",
+      "original_file": "[ORIGINAL_FILE_OR_URL]",
+      "derived_file": "[DERIVED_FILE_PATH]",
+      "modifications": [
+        "recolor",
+        "stroke normalization",
+        "viewBox normalization"
+      ],
+      "attribution_text": "[AUTHOR (YEAR). TITLE [ILLUSTRATION]. LICENSE. SCIDRAW.IO. DOI]",
+      "used_in": [
+        "figure_1",
+        "figure_2"
+      ]
+    }
+  ]
+}

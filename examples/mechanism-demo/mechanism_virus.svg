@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="120mm" viewBox="0 0 1800 1200" role="img" aria-labelledby="mechanism_virus-title mechanism_virus-desc" data-figure-id="mechanism_virus">
+  <title id="mechanism_virus-title">Generic enveloped virus entry</title>
+  <desc id="mechanism_virus-desc">Generic enveloped virus binding a receptor, invaginating the membrane and releasing its genome.</desc>
+  <defs>
+    <style><![CDATA[
+.serif { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; }
+.sans { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; }
+.title { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 42px; font-weight: 700; fill: #1B2430; }
+.subtitle { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 21px; fill: #5B6878; }
+.caption { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 24px; fill: #1B2430; }
+.panel { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 28px; font-weight: 700; fill: #1B2430; }
+.panel-title { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 27px; font-weight: 700; fill: #1B2430; }
+.label { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 23px; fill: #1B2430; }
+.label-bold { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 25px; font-weight: 700; fill: #1B2430; }
+.label-mid { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 23px; fill: #1B2430; text-anchor: middle; }
+.label-bold-mid { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 25px; font-weight: 700; fill: #1B2430; text-anchor: middle; }
+.small { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 21px; fill: #5B6878; }
+.tiny { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 19px; fill: #5B6878; }
+.tiny-mid { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 19px; fill: #5B6878; text-anchor: middle; }
+.mol { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 36px; font-weight: 700; fill: #1B2430; text-anchor: middle; }
+.mol-small { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 28px; font-weight: 700; fill: #1B2430; text-anchor: middle; }
+.sentence { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 27px; fill: #1B2430; }
+.section { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 18px; font-weight: 700; fill: #0072B2; }
+text { text-rendering: geometricPrecision; }
+path, line, rect, circle, ellipse, polygon, polyline { vector-effect: non-scaling-stroke; }
+shape-rendering: geometricPrecision;
+]]></style>
+<marker id="arrow" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L20 10 L0 20 Z" fill="#334155"/>
+    </marker>
+<marker id="arrow-purple" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L20 10 L0 20 Z" fill="#7A5BB5"/>
+    </marker>
+<marker id="arrow-outcome" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L20 10 L0 20 Z" fill="#526173"/>
+    </marker>
+<marker id="dim-arrow" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L20 10 L0 20 Z" fill="#334155"/></marker>
+<symbol id="virus" viewBox="0 0 300 300">
+      <line x1="251.0" y1="150.0" x2="278.0" y2="150.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="278.0" cy="150.0" r="7.5" fill="#D55E00"/><line x1="237.5" y1="200.5" x2="260.9" y2="214.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="260.9" cy="214.0" r="7.5" fill="#D55E00"/><line x1="200.5" y1="237.5" x2="214.0" y2="260.9" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="214.0" cy="260.9" r="7.5" fill="#D55E00"/><line x1="150.0" y1="251.0" x2="150.0" y2="278.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="150.0" cy="278.0" r="7.5" fill="#D55E00"/><line x1="99.5" y1="237.5" x2="86.0" y2="260.9" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="86.0" cy="260.9" r="7.5" fill="#D55E00"/><line x1="62.5" y1="200.5" x2="39.1" y2="214.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="39.1" cy="214.0" r="7.5" fill="#D55E00"/><line x1="49.0" y1="150.0" x2="22.0" y2="150.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="22.0" cy="150.0" r="7.5" fill="#D55E00"/><line x1="62.5" y1="99.5" x2="39.1" y2="86.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="39.1" cy="86.0" r="7.5" fill="#D55E00"/><line x1="99.5" y1="62.5" x2="86.0" y2="39.1" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="86.0" cy="39.1" r="7.5" fill="#D55E00"/><line x1="150.0" y1="49.0" x2="150.0" y2="22.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="150.0" cy="22.0" r="7.5" fill="#D55E00"/><line x1="200.5" y1="62.5" x2="214.0" y2="39.1" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="214.0" cy="39.1" r="7.5" fill="#D55E00"/><line x1="237.5" y1="99.5" x2="260.9" y2="86.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="260.9" cy="86.0" r="7.5" fill="#D55E00"/>
+      <circle cx="150" cy="150" r="101" fill="#FBECE5" stroke="#D55E00" stroke-width="6"/>
+      <polygon points="150.00,92.00 200.23,121.00 200.23,179.00 150.00,208.00 99.77,179.00 99.77,121.00" fill="#FFFFFF" stroke="#8A3E00" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M122 146 C134 130 145 162 157 146 S178 130 184 146" fill="none" stroke="#7A5BB5" stroke-width="5.5" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+  <rect x="0" y="0" width="1800" height="1200" fill="#FFFFFF"/>
+  <text class="title" x="60" y="92">Generic enveloped virus — binding and entry</text>
+  <text class="subtitle" x="60" y="130">Synthetic schematic · not a specific virus or cell type</text>
+  <text class="panel" x="60" y="212">a</text>
+  <text class="panel-title" x="100" y="212">Receptor binding</text>
+  <text class="panel" x="620" y="212">b</text>
+  <text class="panel-title" x="660" y="212">Membrane invagination</text>
+  <text class="panel" x="1210" y="212">c</text>
+  <text class="panel-title" x="1250" y="212">Genome release</text>
+  <use href="#virus" x="140" y="500" width="300" height="300" data-asset-id="virus"/>
+  <path d="M40 868 Q300 838 560 868 L560 894 Q300 864 40 894 Z" fill="#E6F7F2" stroke="#009E73" stroke-width="3.5"/>
+  <line x1="300" y1="861" x2="300" y2="816" stroke="#009E73" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="300" y1="816" x2="280" y2="779" stroke="#009E73" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="300" y1="816" x2="320" y2="779" stroke="#009E73" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="420" y1="861" x2="420" y2="816" stroke="#009E73" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="420" y1="816" x2="400" y2="779" stroke="#009E73" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="420" y1="816" x2="440" y2="779" stroke="#009E73" stroke-width="6.5" stroke-linecap="round"/>
+  <text class="label" x="60" y="458">enveloped virus</text>
+  <text class="label" x="466" y="799">receptor</text>
+  <text class="label" x="60" y="952">cell membrane</text>
+  <path d="M600 852 C700 852 720 966 900 966 C1080 966 1100 852 1200 852 L1200 878 C1100 878 1080 992 900 992 C720 992 700 878 600 878 Z" fill="#E6F7F2" stroke="#009E73" stroke-width="3.5"/>
+  <use href="#virus" x="760" y="645" width="280" height="280" data-asset-id="virus"/>
+  <circle cx="1470" cy="610" r="230" fill="#E6F7F2" stroke="#009E73" stroke-width="5"/>
+  <use href="#virus" x="1355" y="495" width="230" height="230" data-asset-id="virus"/>
+  <path d="M1515 650 C1550 690 1585 610 1620 660 S1670 720 1710 690" fill="none" stroke="#7A5BB5" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow-purple)"/>
+  <text class="label" x="1260" y="352">endosome</text>
+  <text class="label" x="1540" y="815">viral genome</text>
+  <line x1="60" y1="1035" x2="1740" y2="1035" stroke="#D7DEE8" stroke-width="2"/>
+  <text class="caption" x="60" y="1092">Fig. 3 | Generic enveloped-virus entry: receptor binding, membrane invagination and genome release.</text>
+</svg>

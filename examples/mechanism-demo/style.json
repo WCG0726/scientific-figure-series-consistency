@@ -1,0 +1,63 @@
+{
+  "schema_version": "mechanism-demo-style/v1",
+  "status": "self-authored-preview",
+  "units_per_mm": 10,
+  "fonts": {
+    "serif": {
+      "family": "Times New Roman",
+      "stack": "\"Times New Roman\", \"Liberation Serif\", \"Nimbus Roman\", \"Noto Serif CJK SC\", serif"
+    },
+    "sans": {
+      "family": "Arial",
+      "stack": "\"Arial\", \"Liberation Sans\", \"Nimbus Sans\", \"Noto Sans CJK SC\", sans-serif"
+    }
+  },
+  "palette": {
+    "ink": "#1B2430",
+    "muted": "#5B6878",
+    "border": "#D7DEE8",
+    "background": "#FFFFFF",
+    "connector": "#334155",
+    "material": {
+      "base": "#0072B2",
+      "dark": "#005A8C",
+      "tint": "#E8F3FA",
+      "tint2": "#C9E2F3"
+    },
+    "molecule": {
+      "base": "#7A5BB5",
+      "dark": "#553A86",
+      "tint": "#F0EBF8",
+      "tint2": "#D8CCEC"
+    },
+    "cell": {
+      "base": "#009E73",
+      "dark": "#006E50",
+      "tint": "#E6F7F2",
+      "tint2": "#B9E6D8"
+    },
+    "virus": {
+      "base": "#D55E00",
+      "dark": "#8A3E00",
+      "tint": "#FBECE5",
+      "tint2": "#F4C9B5"
+    },
+    "ion": {
+      "base": "#E69F00",
+      "dark": "#8A5A00",
+      "tint": "#FDF2D9"
+    },
+    "outcome": {
+      "base": "#526173",
+      "dark": "#384454",
+      "tint": "#EDF1F5",
+      "tint2": "#D9E0E8"
+    }
+  },
+  "canvas": {
+    "width_units": 1800,
+    "height_units": 1200,
+    "width_mm": 180,
+    "height_mm": 120
+  }
+}

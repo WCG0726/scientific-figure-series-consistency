@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="120mm" viewBox="0 0 1800 1200" role="img" aria-labelledby="mechanism_perovskite-title mechanism_perovskite-desc" data-figure-id="mechanism_perovskite">
+  <title id="mechanism_perovskite-title">Perovskite ABX₃ structure</title>
+  <desc id="mechanism_perovskite-desc">Ideal cubic ABX3 perovskite unit cell, BX6 octahedron and site count.</desc>
+  <defs>
+    <style><![CDATA[
+.serif { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; }
+.sans { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; }
+.title { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 42px; font-weight: 700; fill: #1B2430; }
+.subtitle { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 21px; fill: #5B6878; }
+.caption { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 24px; fill: #1B2430; }
+.panel { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 28px; font-weight: 700; fill: #1B2430; }
+.panel-title { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 27px; font-weight: 700; fill: #1B2430; }
+.label { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 23px; fill: #1B2430; }
+.label-bold { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 25px; font-weight: 700; fill: #1B2430; }
+.label-mid { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 23px; fill: #1B2430; text-anchor: middle; }
+.label-bold-mid { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 25px; font-weight: 700; fill: #1B2430; text-anchor: middle; }
+.small { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 21px; fill: #5B6878; }
+.tiny { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 19px; fill: #5B6878; }
+.tiny-mid { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 19px; fill: #5B6878; text-anchor: middle; }
+.mol { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 36px; font-weight: 700; fill: #1B2430; text-anchor: middle; }
+.mol-small { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 28px; font-weight: 700; fill: #1B2430; text-anchor: middle; }
+.sentence { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 27px; fill: #1B2430; }
+.section { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 18px; font-weight: 700; fill: #0072B2; }
+text { text-rendering: geometricPrecision; }
+path, line, rect, circle, ellipse, polygon, polyline { vector-effect: non-scaling-stroke; }
+shape-rendering: geometricPrecision;
+]]></style>
+<marker id="arrow" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L20 10 L0 20 Z" fill="#334155"/>
+    </marker>
+<marker id="arrow-purple" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L20 10 L0 20 Z" fill="#7A5BB5"/>
+    </marker>
+<marker id="arrow-outcome" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L20 10 L0 20 Z" fill="#526173"/>
+    </marker>
+<marker id="dim-arrow" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L20 10 L0 20 Z" fill="#334155"/></marker>
+<symbol id="virus" viewBox="0 0 300 300">
+      <line x1="251.0" y1="150.0" x2="278.0" y2="150.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="278.0" cy="150.0" r="7.5" fill="#D55E00"/><line x1="237.5" y1="200.5" x2="260.9" y2="214.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="260.9" cy="214.0" r="7.5" fill="#D55E00"/><line x1="200.5" y1="237.5" x2="214.0" y2="260.9" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="214.0" cy="260.9" r="7.5" fill="#D55E00"/><line x1="150.0" y1="251.0" x2="150.0" y2="278.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="150.0" cy="278.0" r="7.5" fill="#D55E00"/><line x1="99.5" y1="237.5" x2="86.0" y2="260.9" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="86.0" cy="260.9" r="7.5" fill="#D55E00"/><line x1="62.5" y1="200.5" x2="39.1" y2="214.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="39.1" cy="214.0" r="7.5" fill="#D55E00"/><line x1="49.0" y1="150.0" x2="22.0" y2="150.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="22.0" cy="150.0" r="7.5" fill="#D55E00"/><line x1="62.5" y1="99.5" x2="39.1" y2="86.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="39.1" cy="86.0" r="7.5" fill="#D55E00"/><line x1="99.5" y1="62.5" x2="86.0" y2="39.1" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="86.0" cy="39.1" r="7.5" fill="#D55E00"/><line x1="150.0" y1="49.0" x2="150.0" y2="22.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="150.0" cy="22.0" r="7.5" fill="#D55E00"/><line x1="200.5" y1="62.5" x2="214.0" y2="39.1" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="214.0" cy="39.1" r="7.5" fill="#D55E00"/><line x1="237.5" y1="99.5" x2="260.9" y2="86.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="260.9" cy="86.0" r="7.5" fill="#D55E00"/>
+      <circle cx="150" cy="150" r="101" fill="#FBECE5" stroke="#D55E00" stroke-width="6"/>
+      <polygon points="150.00,92.00 200.23,121.00 200.23,179.00 150.00,208.00 99.77,179.00 99.77,121.00" fill="#FFFFFF" stroke="#8A3E00" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M122 146 C134 130 145 162 157 146 S178 130 184 146" fill="none" stroke="#7A5BB5" stroke-width="5.5" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+  <rect x="0" y="0" width="1800" height="1200" fill="#FFFFFF"/>
+  <text class="title" x="60" y="92">Perovskite ABX₃ — unit cell, coordination and site count</text>
+  <text class="subtitle" x="60" y="130">Ideal cubic archetype · synthetic schematic, not to scale</text>
+  <text class="panel" x="70" y="212">a</text>
+  <text class="panel-title" x="110" y="212">Unit cell</text>
+  <text class="panel" x="650" y="212">b</text>
+  <text class="panel-title" x="690" y="212">BX₆ octahedron</text>
+  <text class="panel" x="1205" y="212">c</text>
+  <text class="panel-title" x="1245" y="212">Site count</text>
+  <line x1="330.00" y1="590.00" x2="330.00" y2="735.00" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="330.00" y1="590.00" x2="204.43" y2="517.50" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="330.00" y1="590.00" x2="455.57" y2="517.50" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="330.00" y1="735.00" x2="204.43" y2="662.50" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="330.00" y1="735.00" x2="455.57" y2="662.50" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="204.43" y1="517.50" x2="204.43" y2="662.50" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="204.43" y1="517.50" x2="330.00" y2="445.00" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="204.43" y1="662.50" x2="330.00" y2="590.00" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="455.57" y1="517.50" x2="455.57" y2="662.50" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="455.57" y1="517.50" x2="330.00" y2="445.00" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="455.57" y1="662.50" x2="330.00" y2="590.00" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="330.00" y1="445.00" x2="330.00" y2="590.00" stroke="#9AA7B6" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="330.00" y1="590.00" x2="392.79" y2="553.75" stroke="#64748B" stroke-width="7.5" stroke-linecap="round"/>
+  <line x1="330.00" y1="590.00" x2="267.21" y2="626.25" stroke="#64748B" stroke-width="7.5" stroke-linecap="round"/>
+  <line x1="330.00" y1="590.00" x2="267.21" y2="553.75" stroke="#64748B" stroke-width="7.5" stroke-linecap="round"/>
+  <line x1="330.00" y1="590.00" x2="392.79" y2="626.25" stroke="#64748B" stroke-width="7.5" stroke-linecap="round"/>
+  <line x1="330.00" y1="590.00" x2="330.00" y2="662.50" stroke="#64748B" stroke-width="7.5" stroke-linecap="round"/>
+  <line x1="330.00" y1="590.00" x2="330.00" y2="517.50" stroke="#64748B" stroke-width="7.5" stroke-linecap="round"/>
+  <circle cx="330.00" cy="590.00" r="27" fill="#009E73" stroke="#006E50" stroke-width="2.5"/>
+    <circle cx="321.36" cy="581.36" r="6.21" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="330.00" cy="735.00" r="27" fill="#009E73" stroke="#006E50" stroke-width="2.5"/>
+    <circle cx="321.36" cy="726.36" r="6.21" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="204.43" cy="517.50" r="27" fill="#009E73" stroke="#006E50" stroke-width="2.5"/>
+    <circle cx="195.79" cy="508.86" r="6.21" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="204.43" cy="662.50" r="27" fill="#009E73" stroke="#006E50" stroke-width="2.5"/>
+    <circle cx="195.79" cy="653.86" r="6.21" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="455.57" cy="517.50" r="27" fill="#009E73" stroke="#006E50" stroke-width="2.5"/>
+    <circle cx="446.93" cy="508.86" r="6.21" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="455.57" cy="662.50" r="27" fill="#009E73" stroke="#006E50" stroke-width="2.5"/>
+    <circle cx="446.93" cy="653.86" r="6.21" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="330.00" cy="445.00" r="27" fill="#009E73" stroke="#006E50" stroke-width="2.5"/>
+    <circle cx="321.36" cy="436.36" r="6.21" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="330.00" cy="590.00" r="27" fill="#009E73" stroke="#006E50" stroke-width="2.5"/>
+    <circle cx="321.36" cy="581.36" r="6.21" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="392.79" cy="553.75" r="20" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="386.39" cy="547.35" r="4.60" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="267.21" cy="626.25" r="20" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="260.81" cy="619.85" r="4.60" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="267.21" cy="553.75" r="20" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="260.81" cy="547.35" r="4.60" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="392.79" cy="626.25" r="20" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="386.39" cy="619.85" r="4.60" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="330.00" cy="662.50" r="20" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="323.60" cy="656.10" r="4.60" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="330.00" cy="517.50" r="20" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="323.60" cy="511.10" r="4.60" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="330.00" cy="590.00" r="16" fill="#0072B2" stroke="#005A8C" stroke-width="2.5"/>
+    <circle cx="324.88" cy="584.88" r="3.68" fill="#FFFFFF" opacity="0.55"/>
+  <line x1="493.57" y1="517.50" x2="493.57" y2="662.50" stroke="#334155" stroke-width="2.5" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+  <text class="label-bold" x="515.57" y="600.00">a</text>
+  <line x1="959.76" y1="565.50" x2="840.24" y2="565.50" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="959.76" y1="565.50" x2="959.76" y2="634.50" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="959.76" y1="565.50" x2="900.00" y2="669.00" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="959.76" y1="565.50" x2="900.00" y2="531.00" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="840.24" y1="634.50" x2="840.24" y2="565.50" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="840.24" y1="634.50" x2="959.76" y2="634.50" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="840.24" y1="634.50" x2="900.00" y2="669.00" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="840.24" y1="634.50" x2="900.00" y2="531.00" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="840.24" y1="565.50" x2="900.00" y2="669.00" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="840.24" y1="565.50" x2="900.00" y2="531.00" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="959.76" y1="634.50" x2="900.00" y2="669.00" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="959.76" y1="634.50" x2="900.00" y2="531.00" stroke="#64748B" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="900" y1="600" x2="959.76" y2="565.50" stroke="#94A3B8" stroke-width="3.3" stroke-linecap="round"/>
+  <line x1="900" y1="600" x2="840.24" y2="634.50" stroke="#94A3B8" stroke-width="3.3" stroke-linecap="round"/>
+  <line x1="900" y1="600" x2="840.24" y2="565.50" stroke="#94A3B8" stroke-width="3.3" stroke-linecap="round"/>
+  <line x1="900" y1="600" x2="959.76" y2="634.50" stroke="#94A3B8" stroke-width="3.3" stroke-linecap="round"/>
+  <line x1="900" y1="600" x2="900.00" y2="669.00" stroke="#94A3B8" stroke-width="3.3" stroke-linecap="round"/>
+  <line x1="900" y1="600" x2="900.00" y2="531.00" stroke="#94A3B8" stroke-width="3.3" stroke-linecap="round"/>
+  <circle cx="959.76" cy="565.50" r="21" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="953.04" cy="558.78" r="4.83" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="840.24" cy="634.50" r="21" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="833.52" cy="627.78" r="4.83" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="840.24" cy="565.50" r="21" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="833.52" cy="558.78" r="4.83" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="959.76" cy="634.50" r="21" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="953.04" cy="627.78" r="4.83" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="900.00" cy="669.00" r="21" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="893.28" cy="662.28" r="4.83" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="900.00" cy="531.00" r="21" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="893.28" cy="524.28" r="4.83" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="900.00" cy="600.00" r="17" fill="#0072B2" stroke="#005A8C" stroke-width="2.5"/>
+    <circle cx="894.56" cy="594.56" r="3.91" fill="#FFFFFF" opacity="0.55"/>
+  <text class="small" x="900" y="797" text-anchor="middle">6 X vertices · 1 B center · coordination number 6</text>
+  <rect x="1210" y="300" width="520" height="500" rx="18" fill="#F8FAFC" stroke="#D7DEE8" stroke-width="2"/>
+  <text class="tiny" x="1238" y="341">Atoms per unit cell</text>
+  <circle cx="1255.00" cy="401.00" r="11" fill="#009E73" stroke="#006E50" stroke-width="2.5"/>
+    <circle cx="1251.48" cy="397.48" r="2.53" fill="#FFFFFF" opacity="0.55"/>
+  <text class="label-bold" x="1280" y="410">A — corners</text>
+  <text class="label" x="1698" y="410" text-anchor="end">8 × 1/8 = 1</text>
+  <circle cx="1255.00" cy="480.00" r="11" fill="#0072B2" stroke="#005A8C" stroke-width="2.5"/>
+    <circle cx="1251.48" cy="476.48" r="2.53" fill="#FFFFFF" opacity="0.55"/>
+  <text class="label-bold" x="1280" y="489">B — body center</text>
+  <text class="label" x="1698" y="489" text-anchor="end">1 × 1 = 1</text>
+  <circle cx="1255.00" cy="559.00" r="11" fill="#D55E00" stroke="#8A3E00" stroke-width="2.5"/>
+    <circle cx="1251.48" cy="555.48" r="2.53" fill="#FFFFFF" opacity="0.55"/>
+  <text class="label-bold" x="1280" y="568">X — face centers</text>
+  <text class="label" x="1698" y="568" text-anchor="end">6 × 1/2 = 3</text>
+  <line x1="1238" y1="620" x2="1702" y2="620" stroke="#D7DEE8" stroke-width="2"/>
+  <text class="label-bold-mid" x="1470" y="676">1 A + 1 B + 3 X = ABX₃</text>
+  <text class="small" x="1240" y="735">B site: 6-coordinate octahedron</text>
+  <text class="small" x="1240" y="773">A site: 12-coordinate cavity</text>
+  <line x1="60" y1="1035" x2="1740" y2="1035" stroke="#D7DEE8" stroke-width="2"/>
+  <text class="caption" x="60" y="1092">Fig. 5 | Ideal cubic ABX₃ perovskite: unit cell, BX₆ coordination and per-cell site count. Schematic; real structures may distort.</text>
+</svg>

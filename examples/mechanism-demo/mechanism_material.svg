@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="120mm" viewBox="0 0 1800 1200" role="img" aria-labelledby="mechanism_material-title mechanism_material-desc" data-figure-id="mechanism_material">
+  <title id="mechanism_material-title">Layered material structure</title>
+  <desc id="mechanism_material-desc">Generic layered material with interlayer ions and surface groups.</desc>
+  <defs>
+    <style><![CDATA[
+.serif { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; }
+.sans { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; }
+.title { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 42px; font-weight: 700; fill: #1B2430; }
+.subtitle { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 21px; fill: #5B6878; }
+.caption { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 24px; fill: #1B2430; }
+.panel { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 28px; font-weight: 700; fill: #1B2430; }
+.panel-title { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 27px; font-weight: 700; fill: #1B2430; }
+.label { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 23px; fill: #1B2430; }
+.label-bold { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 25px; font-weight: 700; fill: #1B2430; }
+.label-mid { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 23px; fill: #1B2430; text-anchor: middle; }
+.label-bold-mid { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 25px; font-weight: 700; fill: #1B2430; text-anchor: middle; }
+.small { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 21px; fill: #5B6878; }
+.tiny { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 19px; fill: #5B6878; }
+.tiny-mid { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 19px; fill: #5B6878; text-anchor: middle; }
+.mol { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 36px; font-weight: 700; fill: #1B2430; text-anchor: middle; }
+.mol-small { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 28px; font-weight: 700; fill: #1B2430; text-anchor: middle; }
+.sentence { font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", "Noto Serif CJK SC", serif; font-size: 27px; fill: #1B2430; }
+.section { font-family: "Arial", "Liberation Sans", "Nimbus Sans", "Noto Sans CJK SC", sans-serif; font-size: 18px; font-weight: 700; fill: #0072B2; }
+text { text-rendering: geometricPrecision; }
+path, line, rect, circle, ellipse, polygon, polyline { vector-effect: non-scaling-stroke; }
+shape-rendering: geometricPrecision;
+]]></style>
+<marker id="arrow" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L20 10 L0 20 Z" fill="#334155"/>
+    </marker>
+<marker id="arrow-purple" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L20 10 L0 20 Z" fill="#7A5BB5"/>
+    </marker>
+<marker id="arrow-outcome" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L20 10 L0 20 Z" fill="#526173"/>
+    </marker>
+<marker id="dim-arrow" viewBox="0 0 20 20" markerWidth="24" markerHeight="24" refX="17" refY="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L20 10 L0 20 Z" fill="#334155"/></marker>
+<symbol id="virus" viewBox="0 0 300 300">
+      <line x1="251.0" y1="150.0" x2="278.0" y2="150.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="278.0" cy="150.0" r="7.5" fill="#D55E00"/><line x1="237.5" y1="200.5" x2="260.9" y2="214.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="260.9" cy="214.0" r="7.5" fill="#D55E00"/><line x1="200.5" y1="237.5" x2="214.0" y2="260.9" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="214.0" cy="260.9" r="7.5" fill="#D55E00"/><line x1="150.0" y1="251.0" x2="150.0" y2="278.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="150.0" cy="278.0" r="7.5" fill="#D55E00"/><line x1="99.5" y1="237.5" x2="86.0" y2="260.9" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="86.0" cy="260.9" r="7.5" fill="#D55E00"/><line x1="62.5" y1="200.5" x2="39.1" y2="214.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="39.1" cy="214.0" r="7.5" fill="#D55E00"/><line x1="49.0" y1="150.0" x2="22.0" y2="150.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="22.0" cy="150.0" r="7.5" fill="#D55E00"/><line x1="62.5" y1="99.5" x2="39.1" y2="86.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="39.1" cy="86.0" r="7.5" fill="#D55E00"/><line x1="99.5" y1="62.5" x2="86.0" y2="39.1" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="86.0" cy="39.1" r="7.5" fill="#D55E00"/><line x1="150.0" y1="49.0" x2="150.0" y2="22.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="150.0" cy="22.0" r="7.5" fill="#D55E00"/><line x1="200.5" y1="62.5" x2="214.0" y2="39.1" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="214.0" cy="39.1" r="7.5" fill="#D55E00"/><line x1="237.5" y1="99.5" x2="260.9" y2="86.0" stroke="#D55E00" stroke-width="4.5" stroke-linecap="round"/><circle cx="260.9" cy="86.0" r="7.5" fill="#D55E00"/>
+      <circle cx="150" cy="150" r="101" fill="#FBECE5" stroke="#D55E00" stroke-width="6"/>
+      <polygon points="150.00,92.00 200.23,121.00 200.23,179.00 150.00,208.00 99.77,179.00 99.77,121.00" fill="#FFFFFF" stroke="#8A3E00" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M122 146 C134 130 145 162 157 146 S178 130 184 146" fill="none" stroke="#7A5BB5" stroke-width="5.5" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+  <rect x="0" y="0" width="1800" height="1200" fill="#FFFFFF"/>
+  <text class="title" x="60" y="92">Layered material — stacked sheets and surface groups</text>
+  <text class="subtitle" x="60" y="130">Synthetic schematic · generic layered nanomaterial</text>
+  <text class="panel" x="70" y="212">a</text>
+  <text class="panel-title" x="110" y="212">Side view</text>
+  <text class="panel" x="1100" y="212">b</text>
+  <text class="panel-title" x="1140" y="212">Top-view lattice</text>
+  <rect x="200" y="340" width="620" height="58" rx="16" fill="#E8F3FA" stroke="#0072B2" stroke-width="4"/>
+  <rect x="220" y="520" width="620" height="58" rx="16" fill="#E8F3FA" stroke="#0072B2" stroke-width="4"/>
+  <rect x="240" y="700" width="620" height="58" rx="16" fill="#E8F3FA" stroke="#0072B2" stroke-width="4"/>
+  <line x1="260" y1="340" x2="260" y2="302" stroke="#009E73" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="260" cy="293" r="10" fill="#009E73" stroke="#006E50" stroke-width="2"/>
+  <line x1="350" y1="340" x2="350" y2="302" stroke="#009E73" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="350" cy="293" r="10" fill="#009E73" stroke="#006E50" stroke-width="2"/>
+  <line x1="440" y1="340" x2="440" y2="302" stroke="#009E73" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="440" cy="293" r="10" fill="#009E73" stroke="#006E50" stroke-width="2"/>
+  <line x1="530" y1="340" x2="530" y2="302" stroke="#009E73" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="530" cy="293" r="10" fill="#009E73" stroke="#006E50" stroke-width="2"/>
+  <line x1="620" y1="340" x2="620" y2="302" stroke="#009E73" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="620" cy="293" r="10" fill="#009E73" stroke="#006E50" stroke-width="2"/>
+  <line x1="710" y1="340" x2="710" y2="302" stroke="#009E73" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="710" cy="293" r="10" fill="#009E73" stroke="#006E50" stroke-width="2"/>
+  <line x1="800" y1="340" x2="800" y2="302" stroke="#009E73" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="800" cy="293" r="10" fill="#009E73" stroke="#006E50" stroke-width="2"/>
+  <text class="label" x="220" y="263">surface groups</text>
+  <circle cx="330" cy="459" r="15" fill="#E69F00" stroke="#8A5A00" stroke-width="3"/>
+  <circle cx="430" cy="459" r="15" fill="#E69F00" stroke="#8A5A00" stroke-width="3"/>
+  <circle cx="530" cy="459" r="15" fill="#E69F00" stroke="#8A5A00" stroke-width="3"/>
+  <circle cx="630" cy="459" r="15" fill="#E69F00" stroke="#8A5A00" stroke-width="3"/>
+  <circle cx="730" cy="459" r="15" fill="#E69F00" stroke="#8A5A00" stroke-width="3"/>
+  <circle cx="350" cy="639" r="15" fill="#E69F00" stroke="#8A5A00" stroke-width="3"/>
+  <circle cx="450" cy="639" r="15" fill="#E69F00" stroke="#8A5A00" stroke-width="3"/>
+  <circle cx="550" cy="639" r="15" fill="#E69F00" stroke="#8A5A00" stroke-width="3"/>
+  <circle cx="650" cy="639" r="15" fill="#E69F00" stroke="#8A5A00" stroke-width="3"/>
+  <circle cx="750" cy="639" r="15" fill="#E69F00" stroke="#8A5A00" stroke-width="3"/>
+  <line x1="850" y1="366" x2="822" y2="366" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <text class="label" x="862" y="374">layer</text>
+  <line x1="850" y1="462" x2="746" y2="460" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <text class="label" x="862" y="471">interlayer ion</text>
+  <line x1="850" y1="636" x2="768" y2="639" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <text class="label" x="862" y="646">interlayer spacing</text>
+  <polygon points="1376.11,320.00 1435.00,354.00 1435.00,422.00 1376.11,456.00 1317.22,422.00 1317.22,354.00" fill="none" stroke="#0072B2" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="1493.89,320.00 1552.78,354.00 1552.78,422.00 1493.89,456.00 1435.00,422.00 1435.00,354.00" fill="none" stroke="#0072B2" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="1611.67,320.00 1670.56,354.00 1670.56,422.00 1611.67,456.00 1552.78,422.00 1552.78,354.00" fill="none" stroke="#0072B2" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="1317.22,422.00 1376.11,456.00 1376.11,524.00 1317.22,558.00 1258.33,524.00 1258.33,456.00" fill="none" stroke="#0072B2" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="1435.00,422.00 1493.89,456.00 1493.89,524.00 1435.00,558.00 1376.11,524.00 1376.11,456.00" fill="none" stroke="#0072B2" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="1552.78,422.00 1611.67,456.00 1611.67,524.00 1552.78,558.00 1493.89,524.00 1493.89,456.00" fill="none" stroke="#0072B2" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="1376.11,524.00 1435.00,558.00 1435.00,626.00 1376.11,660.00 1317.22,626.00 1317.22,558.00" fill="none" stroke="#0072B2" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="1493.89,524.00 1552.78,558.00 1552.78,626.00 1493.89,660.00 1435.00,626.00 1435.00,558.00" fill="none" stroke="#0072B2" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="1611.67,524.00 1670.56,558.00 1670.56,626.00 1611.67,660.00 1552.78,626.00 1552.78,558.00" fill="none" stroke="#0072B2" stroke-width="3.4" stroke-linejoin="round"/>
+  <circle cx="1611.7" cy="524" r="9.5" fill="#009E73" stroke="#006E50" stroke-width="2"/>
+  <circle cx="1376.1" cy="558" r="9.5" fill="#009E73" stroke="#006E50" stroke-width="2"/>
+  <circle cx="1493.9" cy="558" r="9.5" fill="#009E73" stroke="#006E50" stroke-width="2"/>
+  <circle cx="1305" cy="735" r="9" fill="#009E73"/>
+  <text class="small" x="1325" y="742">surface site</text>
+  <line x1="60" y1="1035" x2="1740" y2="1035" stroke="#D7DEE8" stroke-width="2"/>
+  <text class="caption" x="60" y="1092">Fig. 1 | Generic layered material: stacked sheets, interlayer ions, surface groups and a top-view lattice.</text>
+</svg>
